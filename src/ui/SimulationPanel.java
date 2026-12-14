@@ -1,11 +1,9 @@
 package ui;
 
-import service.EnrollmentService;
-import service.InputValidator;
-import service.InvalidInputException;
-import service.SimulationResult;
-import service.SimulationRunner;
-
+import java.awt.BorderLayout;
+import java.awt.Color;
+import java.awt.FlowLayout;
+import java.util.concurrent.ExecutionException;
 import javax.swing.BorderFactory;
 import javax.swing.JButton;
 import javax.swing.JLabel;
@@ -14,10 +12,11 @@ import javax.swing.JScrollPane;
 import javax.swing.JTextArea;
 import javax.swing.JTextField;
 import javax.swing.SwingWorker;
-import java.awt.BorderLayout;
-import java.awt.Color;
-import java.awt.FlowLayout;
-import java.util.concurrent.ExecutionException;
+import service.EnrollmentService;
+import service.InputValidator;
+import service.InvalidInputException;
+import service.SimulationResult;
+import service.SimulationRunner;
 
 public class SimulationPanel extends JPanel {
     private final EnrollmentService service;

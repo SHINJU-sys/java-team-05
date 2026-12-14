@@ -1,10 +1,8 @@
 package ui;
 
-import service.EnrollmentException;
-import service.EnrollmentService;
-import service.InputValidator;
-import service.InvalidInputException;
-
+import java.awt.BorderLayout;
+import java.awt.Color;
+import java.awt.FlowLayout;
 import javax.swing.BorderFactory;
 import javax.swing.JButton;
 import javax.swing.JComboBox;
@@ -13,9 +11,10 @@ import javax.swing.JPanel;
 import javax.swing.JScrollPane;
 import javax.swing.JTextArea;
 import javax.swing.JTextField;
-import java.awt.BorderLayout;
-import java.awt.Color;
-import java.awt.FlowLayout;
+import service.EnrollmentException;
+import service.EnrollmentService;
+import service.InputValidator;
+import service.InvalidInputException;
 
 public class EnrollmentPanel extends JPanel {
     private final EnrollmentService service;
@@ -39,7 +38,7 @@ public class EnrollmentPanel extends JPanel {
         form.add(new JLabel("Student ID (1-10 in sample data):"));
         form.add(idField);
         form.add(new JLabel("Subject:"));
-        form.add(subjectBox)
+        form.add(subjectBox);
         form.add(new JLabel("Section:"));
         form.add(sectionBox);
 
@@ -103,3 +102,7 @@ public class EnrollmentPanel extends JPanel {
     public JButton getEnrollButton() { return enrollButton; }
     public JButton getSwitchButton() { return switchButton; }
 }
+
+// New-Item -ItemType Directory -Force -Path bin_17 | Out-Null 
+// javac --release 17 -d bin_17 src/model/*.java src/service/*.java src/ui/*.java 
+// java -cp bin_17 ui.App
