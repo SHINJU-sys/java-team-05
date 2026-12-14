@@ -68,18 +68,18 @@ public class EnrollmentPanel extends JPanel {
             int section = sectionBox.getSelectedIndex();
             String ok;
             switch (action) {
-                case "enroll":
+                case "enroll" -> {
                     service.enroll(id, subject, section);
                     ok = "Student " + id + " enrolled in " + EnrollmentService.label(subject, section);
-                    break;
-                case "drop":
+                }
+                case "drop" -> {
                     service.drop(id, subject);
                     ok = "Student " + id + " dropped " + EnrollmentService.SUBJECT_NAMES[subject];
-                    break;
-                default:
+                }
+                default -> {
                     service.switchSection(id, subject, section);
                     ok = "Student " + id + " switched to " + EnrollmentService.label(subject, section);
-                    break;
+                }
             }
             show(true, ok);
             onChange.run();
@@ -102,7 +102,3 @@ public class EnrollmentPanel extends JPanel {
     public JButton getEnrollButton() { return enrollButton; }
     public JButton getSwitchButton() { return switchButton; }
 }
-
-// New-Item -ItemType Directory -Force -Path bin_17 | Out-Null 
-// javac --release 17 -d bin_17 src/model/*.java src/service/*.java src/ui/*.java 
-// java -cp bin_17 ui.App
