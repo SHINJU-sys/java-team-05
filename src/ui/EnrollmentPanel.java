@@ -39,7 +39,7 @@ public class EnrollmentPanel extends JPanel {
         form.add(new JLabel("Student ID (1-10 in sample data):"));
         form.add(idField);
         form.add(new JLabel("Subject:"));
-        form.add(subjectBox);
+        form.add(subjectBox)
         form.add(new JLabel("Section:"));
         form.add(sectionBox);
 
