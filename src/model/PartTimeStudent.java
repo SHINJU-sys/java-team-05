@@ -16,4 +16,6 @@ public class PartTimeStudent extends Student {
 
     @Override
     public String toString() { return "Part-time: " + super.toString(); }
+
 }
+   

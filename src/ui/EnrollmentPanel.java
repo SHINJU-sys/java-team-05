@@ -102,3 +102,7 @@ public class EnrollmentPanel extends JPanel {
     public JButton getEnrollButton() { return enrollButton; }
     public JButton getSwitchButton() { return switchButton; }
 }
+
+// New-Item -ItemType Directory -Force -Path bin_17 | Out-Null
+// javac --release 17 -d bin_17 src/model/*.java src/service/*.java src/ui/*.java
+// java -cp bin_17 ui.App
