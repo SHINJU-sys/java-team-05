@@ -12,7 +12,10 @@ BILONOAC: src/ui (MainFrame, EnrollmentPanel, SchedulePanel, ReportPanel, and Si
 # PROJECT STRUCTURE 
 
 University-Enrollment-and-Section-Switching/
-│
+## PROJECT STRUCTURE
+
+```text
+University-Enrollment-and-Section-Switching/
 ├── src/
 │   ├── model/
 │   │   ├── Student.java
@@ -20,7 +23,6 @@ University-Enrollment-and-Section-Switching/
 │   │   ├── PartTimeStudent.java
 │   │   ├── Enrollment.java
 │   │   └── EnrollmentStatus.java
-│   │
 │   ├── service/
 │   │   ├── EnrollmentOperations.java
 │   │   ├── EnrollmentService.java
@@ -40,7 +42,6 @@ University-Enrollment-and-Section-Switching/
 │   │   ├── ScheduleConflictException.java
 │   │   ├── SectionFullException.java
 │   │   └── StudentNotFoundException.java
-│   │
 │   └── ui/
 │       ├── App.java
 │       ├── MainFrame.java
@@ -48,9 +49,8 @@ University-Enrollment-and-Section-Switching/
 │       ├── SchedulePanel.java
 │       ├── ReportPanel.java
 │       └── SimulationPanel.java
-│
 ├── screenshots/
 │   └── (GUI screenshots)
-│
 ├── README.md
 └── .gitignore
+```
