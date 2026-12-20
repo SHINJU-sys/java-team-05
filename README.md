@@ -9,9 +9,6 @@ QUERUBIN: src/service (Enrollment rules, section switching, validation, exceptio
 
 BILONOAC: src/ui (MainFrame, EnrollmentPanel, SchedulePanel, ReportPanel, and SimulationPanel)
 
-# PROJECT STRUCTURE 
-
-University-Enrollment-and-Section-Switching/
 ## PROJECT STRUCTURE
 
 ```text
